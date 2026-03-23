@@ -1,0 +1,49 @@
+Smoothie Protein Bar Project/
+│
+├── app/                          ← Next.js App Router pages
+│   ├── layout.tsx                ← Root layout (Navbar, Footer, CartDrawer)
+│   ├── globals.css               ← Global styles + Google Fonts
+│   ├── page.tsx                  ← 🏠 Home page
+│   ├── menu/page.tsx             ← 🥤 Menu page
+│   ├── product/[id]/page.tsx     ← 🛒 Product detail + customizer
+│   ├── cart/page.tsx             ← 🛍 Cart page
+│   ├── checkout/page.tsx         ← 💳 Checkout page
+│   ├── order-confirmation/       ← ✅ Order confirmation
+│   ├── about/page.tsx            ← ℹ️ About page
+│   ├── contact/page.tsx          ← 📬 Contact page
+│   └── admin/page.tsx            ← 🔧 Admin dashboard
+│
+├── components/
+│   ├── home/                     ← 9 homepage sections
+│   │   ├── HeroSection.tsx
+│   │   ├── BestSellers.tsx
+│   │   ├── CategoriesSection.tsx
+│   │   ├── WhyOrderDirect.tsx
+│   │   ├── FreshIngredients.tsx
+│   │   ├── Testimonials.tsx
+│   │   ├── RewardsTeaser.tsx
+│   │   ├── BusinessInfo.tsx
+│   │   └── InstagramSection.tsx
+│   ├── layout/                   ← Navbar, Footer, Cart Drawer
+│   │   ├── Navbar.tsx
+│   │   ├── Footer.tsx
+│   │   ├── CartDrawer.tsx
+│   │   ├── BottomNav.tsx
+│   │   └── StickyOrderButton.tsx
+│   ├── menu/
+│   │   └── MenuCard.tsx
+│   └── ui/
+│       ├── Button.tsx
+│       └── NutritionTag.tsx
+│
+├── lib/
+│   ├── data/menu.ts              ← 21 mock menu items, 6 categories
+│   ├── store/cartStore.ts        ← Zustand cart (persisted)
+│   ├── types.ts                  ← TypeScript interfaces
+│   └── utils.ts                  ← Helpers, options, formatPrice
+│
+├── public/manifest.json
+├── tailwind.config.ts            ← Brand colors (#8D79B8 palette)
+├── package.json
+├── tsconfig.json
+└── postcss.config.js
